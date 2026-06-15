@@ -1,0 +1,192 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>课程管理 - 华技云管理端</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="main-layout">
+    <aside class="sidebar">
+        <div class="sidebar-header" style="background:linear-gradient(135deg,#062c5a,#094086);"><h1><i class="bi bi-shield-lock-fill"></i>管理端</h1></div>
+        <nav class="sidebar-menu">
+            <div class="menu-section">核心管理</div>
+            <a href="dashboard.html" class="menu-item"><i class="bi bi-speedometer2"></i>管理仪表盘</a>
+            <a href="users.html" class="menu-item"><i class="bi bi-people"></i>用户管理</a>
+            <a href="courses.html" class="menu-item active"><i class="bi bi-book"></i>课程管理</a>
+            <a href="certifications.html" class="menu-item"><i class="bi bi-award"></i>认证管理</a>
+            <div class="menu-section">运营管理</div>
+            <a href="labs.html" class="menu-item"><i class="bi bi-cloud-haze"></i>实训管理</a>
+            <a href="competitions.html" class="menu-item"><i class="bi bi-trophy"></i>赛事管理</a>
+            <a href="jobs.html" class="menu-item"><i class="bi bi-briefcase"></i>就业管理</a>
+            <div class="menu-section">数据与系统</div>
+            <a href="analytics.html" class="menu-item"><i class="bi bi-graph-up"></i>数据统计</a>
+            <a href="settings.html" class="menu-item"><i class="bi bi-gear"></i>系统设置</a>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="user-info">
+                <div class="user-avatar" style="background:#e8a838;">管</div>
+                <div class="user-details"><div class="user-name">管理员</div><div class="user-role">系统管理员</div></div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="top-header">
+            <div class="header-left">
+                <div class="header-nav">
+                    <a href="dashboard.html">仪表盘</a>
+                    <a href="users.html">用户管理</a>
+                    <a href="courses.html" class="active">课程管理</a>
+                    <a href="analytics.html">数据统计</a>
+                    <a href="settings.html">系统设置</a>
+                </div>
+            </div>
+            <div class="header-right">
+                <div class="header-icon" title="消息"><i class="bi bi-bell"></i><span class="badge"></span></div>
+                <a href="../index.html" class="btn btn-sm btn-outline" style="text-decoration:none;"><i class="bi bi-box-arrow-right"></i> 退出</a>
+            </div>
+        </header>
+
+        <div class="page-content">
+            <div class="page-title"><h2><i class="bi bi-book me-2"></i>课程管理</h2><p>管理课程内容、章节和学习资源</p></div>
+
+            <!-- 操作栏 -->
+            <div class="card mb-4">
+                <div class="card-body" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+                    <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                        <div class="search-box"><i class="bi bi-search"></i><input type="text" placeholder="搜索课程名称..."></div>
+                        <select style="padding:8px 12px;border:1px solid #e5e7eb;border-radius:6px;font-size:13px;">
+                            <option>全部类别</option><option>HCIA</option><option>HCIP</option><option>HCIE</option>
+                        </select>
+                    </div>
+                    <button class="btn btn-primary"><i class="bi bi-plus-lg me-1"></i>创建课程</button>
+                </div>
+            </div>
+
+            <!-- 课程列表 -->
+            <div class="grid-3">
+                <div class="img-card">
+                    <div class="img-wrapper" style="height:140px;">
+                        <img src="https://img.alicdn.com/imgextra/i2/O1CN01QeJFdg1YcCZ7XeVDK_!!6000000003069-2.png" alt="HCIA">
+                    </div>
+                    <div class="card-content">
+                        <h4>HCIA-Datacom 基础认证</h4>
+                        <p style="font-size:12px;color:#999;margin-bottom:8px;">8章 · 32课时 · 128人学习</p>
+                        <div style="display:flex;justify-content:space-between;align-items:center;">
+                            <span class="tag tag-success">已上线</span>
+                            <div>
+                                <a href="#" class="btn btn-sm btn-outline">编辑</a>
+                                <a href="#" class="btn btn-sm btn-outline text-danger">下架</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="img-card">
+                    <div class="img-wrapper" style="height:140px;">
+                        <img src="https://img.alicdn.com/imgextra/i4/O1CN01ZJQzfT1YcCZ8WqXyG_!!6000000003069-2.png" alt="HCIP">
+                    </div>
+                    <div class="card-content">
+                        <h4>HCIP-Datacom 高级认证</h4>
+                        <p style="font-size:12px;color:#999;margin-bottom:8px;">10章 · 48课时 · 256人学习</p>
+                        <div style="display:flex;justify-content:space-between;align-items:center;">
+                            <span class="tag tag-success">已上线</span>
+                            <div>
+                                <a href="#" class="btn btn-sm btn-outline">编辑</a>
+                                <a href="#" class="btn btn-sm btn-outline text-danger">下架</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="img-card">
+                    <div class="img-wrapper" style="height:140px;">
+                        <img src="https://cdn-icons-png.flaticon.com/512/2103/2103655.png" alt="HCIE">
+                    </div>
+                    <div class="card-content">
+                        <h4>HCIE-Datacom 专家认证</h4>
+                        <p style="font-size:12px;color:#999;margin-bottom:8px;">12章 · 56课时 · 89人学习</p>
+                        <div style="display:flex;justify-content:space-between;align-items:center;">
+                            <span class="tag tag-warning">编辑中</span>
+                            <div>
+                                <a href="#" class="btn btn-sm btn-primary">继续编辑</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="img-card">
+                    <div class="img-wrapper" style="height:140px;">
+                        <img src="https://cdn-icons-png.flaticon.com/512/4149/4149643.png" alt="云计算">
+                    </div>
+                    <div class="card-content">
+                        <h4>华为云计算 HCIA-Cloud</h4>
+                        <p style="font-size:12px;color:#999;margin-bottom:8px;">6章 · 24课时 · 312人学习</p>
+                        <div style="display:flex;justify-content:space-between;align-items:center;">
+                            <span class="tag tag-success">已上线</span>
+                            <div>
+                                <a href="#" class="btn btn-sm btn-outline">编辑</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="img-card">
+                    <div class="img-wrapper" style="height:140px;">
+                        <img src="https://cdn-icons-png.flaticon.com/512/2092/2092562.png" alt="大数据">
+                    </div>
+                    <div class="card-content">
+                        <h4>华为大数据 HCIA-Big Data</h4>
+                        <p style="font-size:12px;color:#999;margin-bottom:8px;">7章 · 28课时 · 176人学习</p>
+                        <div style="display:flex;justify-content:space-between;align-items:center;">
+                            <span class="tag tag-success">已上线</span>
+                            <div>
+                                <a href="#" class="btn btn-sm btn-outline">编辑</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="img-card">
+                    <div class="img-wrapper" style="height:140px;">
+                        <img src="https://cdn-icons-png.flaticon.com/512/3502/3502686.png" alt="AI">
+                    </div>
+                    <div class="card-content">
+                        <h4>华为人工智能 HCIA-AI</h4>
+                        <p style="font-size:12px;color:#999;margin-bottom:8px;">9章 · 36课时 · 203人学习</p>
+                        <div style="display:flex;justify-content:space-between;align-items:center;">
+                            <span class="tag tag-info">待审核</span>
+                            <div>
+                                <a href="#" class="btn btn-sm btn-primary">审核</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/common.js"></script>
+<script>document.addEventListener('DOMContentLoaded', async function() {
+    try {
+        const res = await apiRequest('/admin/courses');
+        if (res && res.success && res.data) {
+            const cards = document.querySelectorAll('.img-card');
+            res.data.forEach(function(c, i) {
+                if (i < cards.length) {
+                    const h4 = cards[i].querySelector('h4');
+                    const p = cards[i].querySelector('p');
+                    if (h4) h4.textContent = c.name;
+                    if (p) p.textContent = (c.totalChapters||0) + '章 · ' + (c.totalHours||0) + '课时 · ' + (c.studentCount||0) + '人学习';
+                    const tag = cards[i].querySelector('.tag');
+                    if (tag) {
+                        tag.textContent = c.status === 'PUBLISHED' ? '已上线' : c.status === 'PENDING' ? '待审核' : '编辑中';
+                        tag.className = 'tag tag-' + (c.status === 'PUBLISHED' ? 'success' : c.status === 'PENDING' ? 'info' : 'warning');
+                    }
+                }
+            });
+        }
+    } catch(e) {}
+});</script>
+</body>
+</html>

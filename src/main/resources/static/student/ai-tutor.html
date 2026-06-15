@@ -1,0 +1,156 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>助学智能体 - 华技云学生端</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="main-layout">
+    <aside class="sidebar">
+        <div class="sidebar-header"><h1><i class="bi bi-cloud-fill"></i>华技云</h1></div>
+        <nav class="sidebar-menu">
+            <div class="menu-section">主要功能</div>
+            <a href="dashboard.html" class="menu-item"><i class="bi bi-house-door"></i>工作台</a>
+            <a href="courses.html" class="menu-item"><i class="bi bi-book"></i>课程学习</a>
+            <a href="exams.html" class="menu-item"><i class="bi bi-journal-check"></i>题库练习</a>
+            <a href="cloud-lab.html" class="menu-item"><i class="bi bi-cloud-haze"></i>华为云实训</a>
+            <a href="ai-tutor.html" class="menu-item active"><i class="bi bi-robot"></i>助学智能体</a>
+            <div class="menu-section">扩展功能</div>
+            <a href="competitions.html" class="menu-item"><i class="bi bi-trophy"></i>赛事训练</a>
+            <a href="jobs.html" class="menu-item"><i class="bi bi-briefcase"></i>就业岗位</a>
+            <a href="analytics.html" class="menu-item"><i class="bi bi-bar-chart"></i>学情数据</a>
+            <a href="settings.html" class="menu-item"><i class="bi bi-gear"></i>个人设置</a>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="user-info">
+                <div class="user-avatar">学</div>
+                <div class="user-details"><div class="user-name">学生用户</div><div class="user-role">华为ICT学员</div></div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="top-header">
+            <div class="header-left">
+                <div class="header-nav">
+                    <a href="dashboard.html">首页</a>
+                    <a href="courses.html">教学管理</a>
+                    <a href="exams.html">认证备考</a>
+                    <a href="cloud-lab.html">云端实训</a>
+                    <a href="ai-tutor.html" class="active">助学智能体</a>
+                    <a href="competitions.html">赛事中心</a>
+                    <a href="jobs.html">就业服务</a>
+                </div>
+            </div>
+            <div class="header-right">
+                <div class="header-icon" title="消息"><i class="bi bi-bell"></i><span class="badge"></span></div>
+                <a href="../index.html" class="btn btn-sm btn-outline" style="text-decoration:none;"><i class="bi bi-box-arrow-right"></i> 退出</a>
+            </div>
+        </header>
+
+        <div class="page-content">
+            <div class="page-title"><h2><i class="bi bi-robot me-2"></i>助学智能体</h2><p>AI驱动的个性化学习助手，专注力监测+智能答疑</p></div>
+
+            <div class="row-2">
+                <!-- 智能对话 -->
+                <div class="card" style="display:flex;flex-direction:column;height:600px;">
+                    <div class="card-header">
+                        <h3><i class="bi bi-chat-dots me-2"></i>AI学习助手</h3>
+                        <span class="tag tag-success">在线</span>
+                    </div>
+                    <div style="flex:1;padding:16px;overflow-y:auto;background:#f8fafc;" id="chatMessages">
+                        <div style="display:flex;gap:10px;margin-bottom:16px;">
+                            <div style="width:32px;height:32px;border-radius:50%;background:#094086;display:flex;align-items:center;justify-content:center;color:white;font-size:12px;flex-shrink:0;">AI</div>
+                            <div style="background:white;padding:12px 16px;border-radius:0 12px 12px 12px;box-shadow:0 1px 3px rgba(0,0,0,0.05);max-width:80%;">
+                                <p style="margin:0;font-size:14px;">你好！我是华技云AI学习助手，可以帮你解答华为ICT认证相关问题。有什么可以帮你的吗？</p>
+                            </div>
+                        </div>
+                        <div style="display:flex;gap:10px;margin-bottom:16px;justify-content:flex-end;">
+                            <div style="background:#094086;color:white;padding:12px 16px;border-radius:12px 0 12px 12px;max-width:80%;">
+                                <p style="margin:0;font-size:14px;">请问OSPF协议的工作原理是什么？</p>
+                            </div>
+                            <div style="width:32px;height:32px;border-radius:50%;background:#e5e7eb;display:flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">我</div>
+                        </div>
+                        <div style="display:flex;gap:10px;margin-bottom:16px;">
+                            <div style="width:32px;height:32px;border-radius:50%;background:#094086;display:flex;align-items:center;justify-content:center;color:white;font-size:12px;flex-shrink:0;">AI</div>
+                            <div style="background:white;padding:12px 16px;border-radius:0 12px 12px 12px;box-shadow:0 1px 3px rgba(0,0,0,0.05);max-width:80%;">
+                                <p style="margin:0;font-size:14px;">OSPF（开放最短路径优先）是一种链路状态路由协议，工作原理如下：</p>
+                                <ol style="margin:8px 0 0 16px;font-size:13px;">
+                                    <li>邻居发现：通过Hello报文发现相邻路由器</li>
+                                    <li>链路状态交换：建立邻接关系后交换LSA</li>
+                                    <li>计算路由：使用Dijkstra算法计算最短路径</li>
+                                    <li>维护路由表：更新本地路由表</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="padding:16px;border-top:1px solid #e5e7eb;display:flex;gap:10px;">
+                        <input type="text" placeholder="输入你的问题..." style="flex:1;padding:10px 16px;border:1px solid #e5e7eb;border-radius:6px;font-size:14px;" onkeypress="if(event.key==='Enter')sendMessage(this)">
+                        <button class="btn btn-primary" onclick="sendMessage(this.previousElementSibling)"><i class="bi bi-send"></i></button>
+                    </div>
+                </div>
+
+                <!-- 右侧功能 -->
+                <div style="display:flex;flex-direction:column;gap:20px;">
+                    <!-- 专注力监测 -->
+                    <div class="card">
+                        <div class="card-header"><h3><i class="bi bi-eye-fill me-2"></i>专注力监测</h3></div>
+                        <div class="card-body" style="text-align:center;">
+                            <img src="https://cdn-icons-png.flaticon.com/512/2991/2991108.png" style="width:64px;margin-bottom:12px;">
+                            <h3 style="font-size:32px;color:#094086;">86%</h3>
+                            <p style="color:#666;font-size:13px;">当前专注度</p>
+                            <div class="progress-bar" style="margin:12px 0 8px;">
+                                <div class="progress-fill" style="width:86%"></div>
+                            </div>
+                            <p style="font-size:12px;color:#999;">今日已学习 2小时16分钟</p>
+                        </div>
+                    </div>
+                    <!-- 学习建议 -->
+                    <div class="card">
+                        <div class="card-header"><h3><i class="bi bi-lightbulb me-2"></i>智能建议</h3></div>
+                        <div class="card-body">
+                            <div style="display:flex;flex-direction:column;gap:12px;">
+                                <div style="padding:10px;background:#f0f5fc;border-radius:6px;font-size:13px;">
+                                    <i class="bi bi-check-circle-fill text-primary me-2"></i>建议今日完成HCIA模拟卷（二），距离目标仅差12题
+                                </div>
+                                <div style="padding:10px;background:#fff8e1;border-radius:6px;font-size:13px;">
+                                    <i class="bi bi-exclamation-triangle-fill text-warning me-2"></i>OSPF区域划分知识点掌握度较低，建议复习
+                                </div>
+                                <div style="padding:10px;background:#e8f8f0;border-radius:6px;font-size:13px;">
+                                    <i class="bi bi-star-fill text-success me-2"></i>连续学习7天，获得"坚持之星"勋章！
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/common.js"></script>
+<script>
+function sendMessage(input) {
+    if (!input.value.trim()) return;
+    const chat = document.getElementById('chatMessages');
+    const userMsg = document.createElement('div');
+    userMsg.style.cssText = 'display:flex;gap:10px;margin-bottom:16px;justify-content:flex-end;';
+    userMsg.innerHTML = `<div style="background:#094086;color:white;padding:12px 16px;border-radius:12px 0 12px 12px;max-width:80%;"><p style="margin:0;font-size:14px;">${input.value}</p></div><div style="width:32px;height:32px;border-radius:50%;background:#e5e7eb;display:flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">我</div>`;
+    chat.appendChild(userMsg);
+    input.value = '';
+    setTimeout(() => {
+        const aiMsg = document.createElement('div');
+        aiMsg.style.cssText = 'display:flex;gap:10px;margin-bottom:16px;';
+        aiMsg.innerHTML = `<div style="width:32px;height:32px;border-radius:50%;background:#094086;display:flex;align-items:center;justify-content:center;color:white;font-size:12px;flex-shrink:0;">AI</div><div style="background:white;padding:12px 16px;border-radius:0 12px 12px 12px;box-shadow:0 1px 3px rgba(0,0,0,0.05);max-width:80%;"><p style="margin:0;font-size:14px;">感谢你的提问！我正在思考中...</p></div>`;
+        chat.appendChild(aiMsg);
+        chat.scrollTop = chat.scrollHeight;
+    }, 800);
+    chat.scrollTop = chat.scrollHeight;
+}
+</script>
+</body>
+</html>
